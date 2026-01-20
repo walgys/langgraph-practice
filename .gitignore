@@ -1,0 +1,21 @@
+# Python
+.python-version
+__pycache__
+*.pyc
+
+# Environments
+.venv/
+/venv/
+.env
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# uv lock file (recommended to be included in version control for reproducibility, but sometimes ignored for libraries)
+# uv.lock 
+
+# Editors/IDEs
+.idea/  # Example for PyCharm/IntelliJ
+.vscode/ # Example for VS Code, if you wish to ignore project-specific settings
